@@ -1,0 +1,16 @@
+[{
+  "Name": "mojokai",
+  "Description": "A truecolor Monokai-based colorscheme on a dark #1c1c1c background",
+  "Website": "https://github.com/jv-k/micro-mojokai-colorscheme",
+  "License": "ISC",
+  "Tags": ["colorscheme", "monokai", "truecolor", "dark"],
+  "Versions": [
+    {
+      "Version": "1.1.0",
+      "Url": "https://github.com/micro-editor/plugin-channel/releases/download/plugins/micro-mojokai-colorscheme-1.1.0.zip",
+      "Require": {
+        "micro": ">=2.0.0"
+      }
+    }
+  ]
+}]

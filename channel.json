@@ -62,6 +62,9 @@
   // nord colorschemes
   "https://raw.githubusercontent.com/micro-editor/plugin-channel/master/plugins/micro-nord-tc-colors.json",
 
+  // mojokai colorscheme
+  "https://raw.githubusercontent.com/micro-editor/plugin-channel/master/plugins/mojokai.json",
+
   // yapf plugin
   "https://raw.githubusercontent.com/micro-editor/plugin-channel/master/plugins/micro-autofmt.json",
 
