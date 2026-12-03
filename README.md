@@ -27,6 +27,7 @@ This repository contains the 'channel.json' file which lists all official micro 
 | `zigfmt`        | Provides `zig fmt` integration for Zig files            | https://github.com/squeek502/micro-zigfmt                  | :heavy_check_mark:                       |
 | `jlabbrev`      | Provides backslash abbreviations from the julia prompt  | https://github.com/MasFlam/jlabbrev                        | :heavy_check_mark:                       |
 | `nord-colors`   | A set of dark and light colorschemes based on Nord      | https://github.com/KiranWells/micro-nord-tc-colors         | :heavy_check_mark:                       |
+| `mojokai`       | A truecolor Monokai-based colorscheme on a dark #1c1c1c background | https://github.com/jv-k/micro-mojokai-colorscheme | :heavy_check_mark: |
 | `autofmt`          | Runs `yapf` (or other autoformatters) in place when saving files           | https://github.com/a11ce/micro-yapf                        | :heavy_check_mark:                       |
 | `bookmark`      | Bookmark lines and quickly jump between saved positions | https://github.com/haqk/micro-bookmark                     | :heavy_check_mark:                       |
 | `quickfix`      | Adds a functionality similar to VIM quickfix pane       | https://github.com/serge-v/micro-quickfix                  | :heavy_check_mark:                       |
