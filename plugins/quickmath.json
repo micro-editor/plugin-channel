@@ -1,0 +1,13 @@
+[{
+	"Name": "quickmath",
+	"Description": "Quick mathematical input",
+	"Website": "https://github.com/TinCan2/quickmath",
+	"Tags": ["util", "math"],
+	"Versions": [{
+      "Version": "1.0.0",
+      "Url": "https://github.com/TinCan2/quickmath/archive/refs/tags/v1.0.0.zip",
+      "Require": {
+        "micro": ">=2.0.15"
+      }
+    }]
+}]
