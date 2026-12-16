@@ -1,0 +1,14 @@
+[{
+	"Name": "quickmath",
+	"Description": "Quick mathematical input",
+	"Website": "https://github.com/TinCan2/quickmath",
+	"Tags": ["util", "math"],
+	"Liscence": "MIT",
+	"Versions": [{
+      "Version": "1.0.2",
+      "Url": "https://github.com/micro-editor/plugin-channel/releases/download/plugins/quickmath-1.0.2.zip",
+      "Require": {
+        "micro": ">=2.0.15"
+      }
+    }]
+}]
