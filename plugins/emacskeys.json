@@ -1,0 +1,16 @@
+[{
+  "Name": "emacskeys",
+  "Description": "Emacs key bindings for micro, with a mark/region, kill-line and isearch-style search",
+  "Website": "https://github.com/hoqqun/micro-emacs-keys",
+  "Tags": ["emacs", "keybindings"],
+  "License": "MIT",
+  "Versions": [
+    {
+      "Version": "1.0.0",
+      "Url": "https://github.com/micro-editor/plugin-channel/releases/download/plugins/emacskeys-1.0.0.zip",
+      "Require": {
+        "micro": ">=2.0.15"
+      }
+    }
+  ]
+}]
